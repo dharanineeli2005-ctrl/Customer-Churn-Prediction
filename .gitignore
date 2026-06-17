@@ -17,5 +17,3 @@ __pycache__/
 venv/
 env/
 
-model/churn_model.pkl
-model/scaler.pkl
